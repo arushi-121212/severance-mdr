@@ -1,0 +1,32 @@
+.coordinates {
+  position: absolute;
+  bottom: 180px;
+  right: 20px;
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.35);
+  display: flex;
+  gap: 4px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 6px 10px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.coord-label {
+  color: rgba(255, 255, 255, 0.2);
+  margin-right: 4px;
+}
+
+.coord-value {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.coord-sep {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.coord-zoom {
+  margin-left: 8px;
+  color: rgba(255, 255, 255, 0.3);
+}
